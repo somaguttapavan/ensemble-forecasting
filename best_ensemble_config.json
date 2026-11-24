@@ -1,0 +1,60 @@
+{
+    "project": "Panama Electricity Consumption Forecasting",
+    "models": [
+        "Random Forest",
+        "Gradient Boosting",
+        "Extra Trees"
+    ],
+    "ensemble_method": "Horizon-specific weighted ensemble",
+    "horizon_weights": {
+        "1": {
+            "RF": 0.0,
+            "GB": 0.25,
+            "ET": 0.75
+        },
+        "2": {
+            "RF": 0.4,
+            "GB": 0.45,
+            "ET": 0.15
+        },
+        "3": {
+            "RF": 0.0,
+            "GB": 0.8500000000000001,
+            "ET": 0.15
+        },
+        "4": {
+            "RF": 0.0,
+            "GB": 0.25,
+            "ET": 0.75
+        },
+        "5": {
+            "RF": 0.05,
+            "GB": 0.2,
+            "ET": 0.75
+        },
+        "6": {
+            "RF": 0.0,
+            "GB": 0.25,
+            "ET": 0.75
+        },
+        "7": {
+            "RF": 0.1,
+            "GB": 0.0,
+            "ET": 0.9
+        }
+    },
+    "demand_corrections": {
+        "Low": 1.9493253923341465,
+        "Medium": 11.396079246795335,
+        "High": 37.42531789558661
+    },
+    "demand_boundaries": [
+        1082.3532666666665,
+        1292.2508666666668
+    ],
+    "validation_rmse_before_correction": 69.09053604739171,
+    "validation_rmse_after_correction": 65.10333026115927,
+    "validation_improvement_percent": 5.7709869026019245,
+    "oof_demand_correction_improvement_percent": 1.9145,
+    "target_improvement_percent": 12.0
+}
